@@ -1,0 +1,23 @@
+{
+  "name": "iram_wellness_zone",
+  "version": "1.0.0",
+  "description": "A complete, responsive static website for **Iram Wellness Zone** — a weight loss and wellness community. Built with plain **HTML5, CSS3, and vanilla JavaScript** only (no frameworks, no build tools). Ready to deploy directly on **GitHub Pages**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/786riyaz/Iram_Wellness_Zone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/786riyaz/Iram_Wellness_Zone/issues"
+  },
+  "homepage": "https://github.com/786riyaz/Iram_Wellness_Zone#readme",
+  "dependencies": {
+    "ignore": "^7.0.17"
+  }
+}
