@@ -1,0 +1,38 @@
+{
+  "_instructions": "Add one { ... } block per customer inside the [ ] below, with a comma between blocks. Full steps: HOW-TO-MANAGE-CUSTOMERS.md",
+  "customers": [
+    {
+      "name": "Ayesha Khan Pathan",
+      "lost": "15 KG",
+      "duration": "4 Months",
+      "since": "2024",
+      "comment": "I'd tried every diet before this. What actually worked was having a community that checked in on me daily instead of judging me.",
+      "stars": 5,
+      "photo": "Ayesha Khan Pathan-Avatar.jpg",
+      "before": "Ayesha Khan Pathan-Before.jpg",
+      "after": "Ayesha Khan Pathan-After.jpg"
+    },
+    {
+      "name": "Imran Khan Pathan",
+      "lost": "12 KG",
+      "duration": "3 Months",
+      "since": "2023",
+      "comment": "The guidance felt personal, not generic. My coach adjusted my plan every time my schedule changed.",
+      "stars": 5,
+      "photo": "Imran Khan Pathan-Avatar.jpg",
+      "before": "Imran Khan Pathan-Before.jpg",
+      "after": "Imran Khan Pathan-After.jpg"
+    },
+    {
+      "name": "Meera P.",
+      "lost": "20 KG",
+      "duration": "6 Months",
+      "since": "2024",
+      "comment": "Six months in and it doesn't feel like a diet anymore — it just feels like how I live now.",
+      "stars": 5,
+      "photo": "00-Test-Avatar.jpg",
+      "before": "00-Test-Before.jpg",
+      "after": "00-Test-After.jpg"
+    }
+  ]
+}
